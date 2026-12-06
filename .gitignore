@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Готовые сборки программы (исходники — в screentune/, run.py)
+# Исходники: корень проекта (run.py, screentune/, assets/)
+# Готовая программа: папка releases/
+ScreenTune.exe
+ScreenTune.pkg
+# Разрешаем папку с готовыми сборками
+!/releases/
+!/releases/**
+
+# Локальные настройки и журналы (лежат в %APPDATA%, но на всякий случай)
+*.log
+.env
